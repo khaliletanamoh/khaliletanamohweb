@@ -35,14 +35,14 @@ export async function generateMetadata({
 
   if (!project) {
     return {
-      title: "Project Not Found | Khalil Etana",
+      title: "Project not found",
     };
   }
 
-  const pageUrl = `https://khaliletanamoh.com/product/${slug}`;
+  const pageUrl = `https://khaliletanamoh.com/products/${slug}`;
 
   return {
-    title: `${project.title} | Khalil Etana`,
+    title: project.title,
     description: project.text,
     alternates: {
       canonical: pageUrl,
@@ -80,111 +80,40 @@ export default async function ProjectPage({ params }: Props) {
   ].join("\n\n");
 
   return (
-    <main className="min-h-screen px-5 py-16 sm:py-24">
-      <div className="mx-auto max-w-3xl space-y-10">
-
-        {/* Back navigation */}
-        <Link
-          href="/#projects"
-          className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-teal-400"
-        >
-          <ArrowLeft size={17} />
-          Back to Projects
-        </Link>
-
-        {/* Project details */}
-        <article>
-          <div className="flex flex-wrap items-start justify-between gap-4">
-            <div>
-              <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-teal-400">
-                Project Details
-              </p>
-
-              <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                {project.title}
-              </h1>
-            </div>
-
-            <CopyButton text={copyText} />
-          </div>
-
-          <p className="mt-5 text-lg leading-8 text-muted">
-            {project.text}
-          </p>
-
-          {/* Project image */}
-          {project.image && (
-            <div className="relative mt-8 aspect-[16/10] overflow-hidden rounded-xl border border-line">
-              <Image
-                src={project.image}
-                alt={`${project.title} project preview`}
-                fill
-                priority
-                sizes="(max-width: 768px) 100vw, 768px"
-                className="object-cover object-top"
-              />
-            </div>
-          )}
-
-          {/* Technologies */}
-          <section className="mt-10">
-            <h2 className="text-xl font-semibold">
-              Technologies Used
-            </h2>
-
-            <div className="mt-4 flex flex-wrap gap-3">
-              {project.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border border-line px-4 py-2 text-sm text-muted"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-          </section>
-
-          {/* External project link */}
-          <section className="mt-10">
-            <h2 className="text-xl font-semibold">
-              Explore This Project
-            </h2>
-
-            <a
-              href={project.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-teal-500 px-6 py-3 font-semibold text-white transition hover:bg-teal-600"
-            >
-              {isGitHub ? (
-                <>
-                  <Github size={18} />
-                  View GitHub Repository
-                </>
-              ) : (
-                <>
-                  <ExternalLink size={18} />
-                  Visit Live Project
-                </>
-              )}
-
-              <ArrowUpRight size={17} />
-            </a>
-          </section>
-        </article>
-
-        {/* Footer navigation */}
-        <div className="border-t border-line pt-8">
-          <Link
-            href="/#projects"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-teal-400 transition hover:underline"
-          >
-            <ArrowLeft size={16} />
-            Explore More Projects
-          </Link>
+    <main className="container page-section page-enter">
+      <Link href="/#projects" className="text-link">
+        <ArrowLeft size={17} /> Back to projects
+      </Link>
+      <article className="detail-section">
+        <div className="footer-main">
+          <h1 className="page-title">{project.title}</h1>
+          <CopyButton text={copyText} />
         </div>
-
-      </div>
+        <p className="lead">{project.text}</p>
+        {project.image && (
+          <div className="detail-image">
+            <Image
+              src={project.image}
+              alt={`${project.title} project preview`}
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 900px"
+            />
+          </div>
+        )}
+        <section className="detail-section">
+          <h2>Technologies</h2>
+          <p className="detail-copy">{project.tags.join(", ")}</p>
+        </section>
+        <section className="detail-section">
+          <h2>Project link</h2>
+          <a href={project.href} target="_blank" rel="noopener noreferrer" className="button button-primary">
+            {isGitHub ? <Github size={18} /> : <ExternalLink size={18} />}
+            {isGitHub ? "View repository" : "Visit project"}
+            <ArrowUpRight size={17} />
+          </a>
+        </section>
+      </article>
     </main>
   );
 }
