@@ -37,10 +37,10 @@ export default function Hero() {
         <div className="hero-copy">
           <p className="hero-eyebrow"><Sparkles size={15} /> Welcome to my portfolio!</p>
           <h1 className="hero-title">
-            Hi, I’m <span>Khalil Etana</span>
+            Hi, I&apos;m <span>Khalil Etana</span>
           </h1>
           <p className="hero-role">
-            Full-Stack Web Developer &amp; Industrial Engineering Enthusiast
+            Full-Stack Web Developer &amp; Industrial Engineer
           </p>
           <p className="hero-tagline">
             Driven by Innovation <span aria-hidden="true">•</span> Engineering Excellence
