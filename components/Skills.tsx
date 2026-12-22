@@ -174,8 +174,8 @@ export default function Skills() {
         </div>
 
         <p className="technology-disclaimer">
-          "Currently using" reflects technologies already listed in my
-          portfolio. The remaining items are areas I'm learning or exploring.
+          &ldquo;Currently using&rdquo; reflects technologies already listed in my
+          portfolio. The remaining items are areas I&apos;m learning or exploring.
         </p>
 
         {/* Five Technology Category Buttons */}
