@@ -20,7 +20,7 @@ export default function CopyButton({ text }: CopyButtonProps) {
     <button
       type="button"
       onClick={handleCopy}
-      className="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2 text-sm font-medium transition hover:border-teal-400 hover:text-teal-400"
+      className="copy-button"
       aria-label={copied ? "Copied project details" : "Copy project details"}
     >
       {copied ? <Check size={16} /> : <Copy size={16} />}
