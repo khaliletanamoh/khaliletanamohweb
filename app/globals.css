@@ -230,6 +230,15 @@ img {
   padding-block: 48px 64px;
 }
 
+.hero-section {
+  background-color: #040a18;
+  background-image:
+    linear-gradient(90deg, rgb(4 10 24 / 88%) 0%, rgb(4 10 24 / 68%) 55%, rgb(4 10 24 / 42%) 100%),
+    url("/hero-banner-image.png");
+  background-position: center;
+  background-size: cover;
+}
+
 .hero-copy,
 .page-enter {
   animation: page-enter 420ms ease-out both;
