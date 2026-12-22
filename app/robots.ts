@@ -6,6 +6,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: ["/admin", "/login"],
     },
     sitemap: "https://khaliletanamoh.com/sitemap.xml",
     host: "https://khaliletanamoh.com",
