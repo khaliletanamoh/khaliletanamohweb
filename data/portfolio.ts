@@ -7,6 +7,7 @@ export const portfolioData = {
     website: "https://khaliletanamoh.com",
     github: "https://github.com/khaliletanamoh",
     linkedin: "https://www.linkedin.com/in/khaliletanamohd",
+    youtube: "https://www.youtube.com/@khaliletanatech",
     orcid: "https://orcid.org/0009-0005-5740-7324",
     whatsapp: "+251917077240",
     cv: "/cv/khalil-etana-cv.pdf",
