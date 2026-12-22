@@ -8,13 +8,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://khaliletanamoh.com"),
   title: { default: "Khalil Etana | Engineer & Full-Stack Developer", template: "%s | Khalil Etana" },
-  description: "Portfolio of Khalil Etana, an Industrial Engineering student and full-stack developer working with Python, C++, and web technologies.",
+  description: "Portfolio of Khalil Etana, an Industrial Engineer and full-stack developer working with Python, C++, and web technologies.",
   applicationName: "Khalil Etana Portfolio",
   authors: [{ name: "Khalil Etana" }],
   creator: "Khalil Etana",
-  keywords: ["Khalil Etana", "Industrial Engineering", "Full-Stack Web Developer", "Python", "C++", "Ethiopia"],
+  keywords: ["Khalil Etana", "Industrial Engineering", "Full-Stack Developer", "Python", "C++", "Ethiopia"],
   openGraph: { type: "website", locale: "en_US", url: "https://khaliletanamoh.com", siteName: "Khalil Etana", title: "Khalil Etana | Engineer & Full-Stack Developer", description: "Explore Khalil Etana’s engineering background, software projects, and technical interests." },
-  twitter: { card: "summary_large_image", title: "Khalil Etana | Portfolio", description: "Industrial Engineering student and full-stack developer." },
+  twitter: { card: "summary_large_image", title: "Khalil Etana | Portfolio", description: "Industrial Engineer and full-stack developer." },
   robots: { index: true, follow: true },
   icons: { icon: "/images/favicon.ico" },
 };
