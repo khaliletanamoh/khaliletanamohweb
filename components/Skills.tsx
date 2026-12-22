@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo, type CSSProperties } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 import { ArrowUpRight, Code2, Cog, Lightbulb } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { site } from "@/data/site";
